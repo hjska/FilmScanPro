@@ -1,0 +1,28 @@
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/.cxx/
+android/.tools/
+android/local.properties
+
+# Signing secrets (never commit)
+keystore.properties
+signing.properties
+*.jks
+*.keystore
+*.p12
+
+# Build output / APKs (publish APKs through GitHub Releases)
+build/
+output/
+*.apk
+*.aab
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
